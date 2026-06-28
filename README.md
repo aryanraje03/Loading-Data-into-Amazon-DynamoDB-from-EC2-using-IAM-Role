@@ -88,7 +88,7 @@ Click **Create table** and wait for the status to show **Active**.
 
 > Screenshot: DynamoDB Tables view showing ProductCatalog — Active
 
-![DynamoDB Tables view showing](Screenshots/DynamoDB%20Tables%20view%20showing.png)
+![DynamoDB Tables view showing](Screenshots/DynamoDB%20Tables%20view%20showing.jpeg)
 
 ---
 
@@ -122,7 +122,7 @@ sudo yum install git -y
 
 > Screenshot: Installing Git on EC2
 
-![Installing Git on EC2](Screenshots/Installing%20Git%20on%20EC2.png)
+![Installing Git on EC2](Screenshots/Installing%20Git%20on%20EC2.jpeg)
 
 After installation completes, clone the repository containing sample JSON data:
 
@@ -140,7 +140,7 @@ Forum.json   ProductCatalog.json   Reply.json   Thread.json   sampledata.zip
 
 > Screenshot: Cloning the DynamoDB sample data repository
 
-![Cloning the DynamoDB](Screenshots/Cloning%20the%20DynamoDB.png)
+![Cloning the DynamoDB](Screenshots/Cloning%20the%20DynamoDB.jpeg)
 
 ---
 
@@ -160,7 +160,7 @@ Unable to locate credentials. You can configure credentials by running "aws logi
 
 > Screenshot: Running batch-write-item command — credentials error
 
-![Running batch-write-item command](Screenshots/Running%20batch-write-item%20command.png)
+![Running batch-write-item command](Screenshots/Running%20batch-write-item%20command.jpeg)
 
 This confirms the instance has no credentials configured — which is correct behavior. The fix is an IAM role, not hardcoded keys.
 
@@ -188,7 +188,7 @@ Navigate to **AWS Console → IAM → Roles → Create role**.
 
 > Screenshot: IAM Roles list showing EC2DynamoDbFullaccess
 
-![IAM Roles list showing](Screenshots/IAM%20Roles%20list%20showing.png)
+![IAM Roles list showing](Screenshots/IAM%20Roles%20list%20showing.jpeg)
 
 ---
 
@@ -202,14 +202,14 @@ Select the `dynamoDB` instance, then:
 
 > Screenshot: EC2 instance Actions menu, selecting Modify IAM role
 
-![EC2 instance Actions menu, selecting Modify IAM role](Screenshots/EC2%20instance%20Actions%20menu%2C%20selecting%20Modify%20IAM%20role.png)
+![EC2 instance Actions menu, selecting Modify IAM role](Screenshots/EC2%20instance%20Actions%20menu,%20selecting%20Modify%20IAM%20role.jpeg)
 
 - In the IAM role dropdown, select `EC2DynamoDbFullaccess`
 - Click **Update IAM role**
 
 > Screenshot: Modify IAM Role page with EC2DynamoDbFullaccess selected
 
-![Modify IAM Role page with EC2DynamoDbFullaccess](Screenshots/Modify%20IAM%20Role%20page%20with%20EC2DynamoDbFullaccess.png)
+![Modify IAM Role page with EC2DynamoDbFullaccess](Screenshots/Modify%20IAM%20Role%20page%20with%20EC2DynamoDbFullaccess.jpeg)
 
 No reboot is required. The role takes effect immediately.
 
@@ -233,7 +233,7 @@ sudo aws dynamodb batch-write-item --request-items file://ProductCatalog.json
 
 > Screenshot: Successfully running batch-write-item
 
-![Successfully running batch-write-item](Screenshots/Successfully%20running%20batch-write-item.png)
+![Successfully running batch-write-item](Screenshots/Successfully%20running%20batch-write-item.jpeg)
 
 An empty `UnprocessedItems` object confirms **all 8 items were written successfully** to the `ProductCatalog` table.
 
@@ -258,7 +258,7 @@ You will see **8 items returned** with the following IDs and types:
 
 > Screenshot: DynamoDB Explore Items showing 8 items
 
-![DynamoDB Explore Items showing 8 items](Screenshots/DynamoDB%20Explore%20Items%20showing%208%20items.png)
+![DynamoDB Explore Items showing 8 items](Screenshots/DynamoDB%20Explore%20Items%20showing%208%20items.jpeg)
 
 ---
 
